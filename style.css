@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: aliceblue;
+}
+
+.container {
+    height: 200vh;
+    width: 100%;
+    display: flex;
+    background-color: rgb(53, 52, 52);
+    padding: 20px;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+
+.card {
+    height: 300px;
+    width: 250px;
+    /* border: 2px solid; */
+    overflow: hidden;
+    border-radius: 20px;
+    transform: rotateY(20deg);
+
+    &:hover {
+        /* rotate: 20deg; */
+        transform: rotateY(0deg);
+        transition: all 0.3s ease;
+
+    }
+
+}
+
+#card1 {
+    background-color: #1d3929;
+    box-shadow: 5px 5px 20px #358156;
+}
+
+#card2 {
+    background-color: #183243;
+    box-shadow: 5px 5px 20px #2175ad;
+}
+
+#card3 {
+    background-color: #001624;
+    box-shadow: 5px 5px 20px #1b73e5;
+}
+
+#card4 {
+    background: linear-gradient(#0B1A2B, #1C2A44, #3A2A5A);
+    box-shadow: 5px 5px 20px #785ab4;
+}
+
+#card5 {
+    background: linear-gradient(#0E0B1A, #5A2D6B, #C06AA9, #2E4F8A);
+    box-shadow: 5px 5px 20px #8f497d;
+}
+
+#card6 {
+    background: linear-gradient(#2E4642, #2A403E, #324944, #78613d);
+    box-shadow: 5px 5px 20px #016851;
+}
+
+#card7 {
+    background: linear-gradient(#0D0F12, #0D0F12, #4A2F1F, #4b3c26, #D38A42, #a8884d, #b8b88a);
+    box-shadow: 5px 5px 20px #e19346;
+
+}
+
+#card8 {
+    background: linear-gradient(#0B1320, #1A2A3D, #2E4A63, #6d9cbe, #6B4F3C, #cea072, #4d5d74);
+    box-shadow: 5px 5px 20px #012865;
+}
+
+#card9 {
+    background: linear-gradient(#060C1C, #0E1A33, #1A2B4A, #466693, #456591, #5776a0);
+    box-shadow: 5px 5px 20px #97b9ee;
+}
+
+#card10 {
+    background: linear-gradient(#071C17, #0F3A33, #1E6E5D, #49CFA2, #60b095, #3c454a);
+    box-shadow: 5px 5px 20px #08c49b;
+}
+
+#card11 {
+    background: linear-gradient(#04124A, #0A2F5A, #134E6A, #1d9c72);
+    box-shadow: 5px 5px 20px #34905d;
+}
+
+#card12 {
+    background: linear-gradient(#0A1F5A, #143F7A, #1E8FA2, #321845, #390c27);
+    box-shadow: 5px 5px 20px #591788;
+}
+
+.img {
+    width: 250px;
+    height: 150px;
+    /* background: yellowgreen; */
+
+
+}
+
+.img img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+}
+
+.img img:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+
+h1 {
+    padding: 10px;
+    text-transform: capitalize;
+
+}
+
+.para {
+    text-align: center;
+
+}
+
+.button {
+    padding: 0px 10px;
+
+
+}
+
+button {
+    color: #335140;
+    border: none;
+    padding: 7px;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: #001624;
+    border: 1px solid whitesmoke;
+    color: aliceblue;
+    /* box-shadow: 5px 5px 20px #4b8b67; */
+}
